@@ -26,3 +26,24 @@ html{scroll-behavior:smooth}
  .dd-link small{display:none}
  .dd-foot{display:none}
 }
+
+/* Hover polish */
+.nav-dd{border-radius:5px;transition:background .15s,color .15s}
+.nav-dd:hover,.nav-dd:focus-within,.nav-dd.open{background:var(--soft);color:var(--blue)}
+.nav-dd>a,.nav-dd>a:hover{background:transparent!important;color:inherit}
+.nav-dd>a{padding-right:6px}
+.dd-toggle{margin-left:0;padding:6px 12px 6px 2px}
+.dd-toggle svg{transform:rotate(0)}
+.nav-dd:hover .dd-toggle svg,.nav-dd:focus-within .dd-toggle svg,.nav-dd.open .dd-toggle svg{transform:rotate(180deg)}
+.dd-menu{top:calc(100% + 6px);transition:opacity .18s,transform .18s,visibility 0s linear .22s}
+.nav-dd:hover .dd-menu,.nav-dd:focus-within .dd-menu,.nav-dd.open .dd-menu{transition-delay:0s}
+.dd-menu:before{top:-24px;height:24px}
+.dd-menu .dd-link{transition:background .15s,color .15s}
+.dd-menu .dd-link:hover .ico{transform:translateX(2px)}
+@media(max-width:940px){
+ .nav-dd,.nav-dd:hover,.nav-dd:focus-within,.nav-dd.open{background:transparent}
+ .dd-menu{transition:none;top:auto}
+ .nav-dd>a{padding-right:12px}
+}
+.nav-dd>a{color:var(--ink,#0b1b33)}
+.nav-dd:hover>a,.nav-dd:focus-within>a,.nav-dd.open>a{color:var(--blue)}
